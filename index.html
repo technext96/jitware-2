@@ -1,14 +1,168 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World</title>
-  <link href='/style.css' rel='stylesheet'>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Agency Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet"> <!-- Added Montserrat for headings -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"> <!-- Added Font Awesome for icons -->
 </head>
 <body>
-  <h1>Hello, world!</h1>
-  <button onclick="console.log('hello');">Press me</button>
-  <script defer type="text/javascript" src="/main.js"></script>
+    <header>
+        <nav>
+            <div class="container">
+                <div class="logo">Your Agency Logo</div>
+                <ul class="nav-links">
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#team">Team</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <section id="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="animate-fade-in">Innovative Digital Solutions for Your Business</h1>
+                <p class="animate-fade-in delay-1">We are a creative agency specializing in web development, design, and digital marketing.</p>
+                <a href="#contact" class="cta-button animate-fade-in delay-2">Get in Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h2 class="animate-slide-up">About Our Agency</h2>
+            <p class="animate-slide-up delay-1">Founded in [Year], our agency has been dedicated to helping businesses like yours thrive in the digital landscape. We are a team of passionate experts committed to delivering high-quality, results-driven solutions.</p>
+            <p class="animate-slide-up delay-2">Our mission is to provide innovative and effective digital strategies that drive growth and success for our clients.</p>
+        </div>
+    </section>
+
+    <section id="services">
+        <div class="container">
+            <h2 class="animate-slide-up">Our Services</h2>
+            <div class="service-list">
+                <div class="service-item animate-slide-up delay-1">
+                     <i class="fas fa-code"></i> <!-- Example Icon -->
+                    <h3>Web Development</h3>
+                    <p>We build responsive, fast, and scalable websites and web applications using the latest technologies.</p>
+                </div>
+                <div class="service-item animate-slide-up delay-2">
+                     <i class="fas fa-paint-brush"></i> <!-- Example Icon -->
+                    <h3>UI/UX Design</h3>
+                    <p>Our design team creates intuitive, engaging, and visually appealing user interfaces that provide excellent user experiences.</p>
+                </div>
+                <div class="service-item animate-slide-up delay-3">
+                    <i class="fas fa-chart-line"></i> <!-- Example Icon -->
+                    <h3>Digital Marketing</h3>
+                    <p>We develop and implement comprehensive digital marketing strategies to increase your online visibility and reach your target audience.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio">
+        <div class="container">
+            <h2 class="animate-slide-up">Our Portfolio</h2>
+            <div class="portfolio-grid">
+                <div class="portfolio-item animate-slide-up delay-1">
+                    <img src="https://via.placeholder.com/400x300/e0e0e0/333?text=Project+One" alt="Project One">
+                    <h3>Project One: E-commerce Redesign</h3>
+                    <p>A complete redesign of an e-commerce platform, focusing on user experience and conversion rates.</p>
+                </div>
+                 <div class="portfolio-item animate-slide-up delay-2">
+                    <img src="https://via.placeholder.com/400x300/e0e0e0/333?text=Project+Two" alt="Project Two">
+                    <h3>Project Two: Corporate Website</h3>
+                    <p>Development of a professional and informative website for a corporate client.</p>
+                </div>
+                  <div class="portfolio-item animate-slide-up delay-3">
+                    <img src="https://via.placeholder.com/400x300/e0e0e0/333?text=Project+Three" alt="Project Three">
+                    <h3>Project Three: Mobile App UI/UX</h3>
+                    <p>Designing a user-friendly and engaging interface for a new mobile application.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     <section id="team">
+        <div class="container">
+            <h2 class="animate-slide-up">Meet Our Team</h2>
+            <div class="team-grid">
+                 <div class="team-member animate-slide-up delay-1">
+                    <img src="https://via.placeholder.com/150x150/e0e0e0/333?text=Team+Member" alt="Team Member Name">
+                    <h3>Jane Doe</h3>
+                    <p>Chief Executive Officer</p>
+                 </div>
+                 <div class="team-member animate-slide-up delay-2">
+                    <img src="https://via.placeholder.com/150x150/e0e0e0/333?text=Team+Member" alt="Team Member Name">
+                    <h3>John Smith</h3>
+                    <p>Lead Developer</p>
+                </div>
+                <div class="team-member animate-slide-up delay-3">
+                    <img src="https://via.placeholder.com/150x150/e0e0e0/333?text=Team+Member" alt="Team Member Name">
+                    <h3>Emily Johnson</h3>
+                    <p>Lead Designer</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials">
+        <div class="container">
+            <h2 class="animate-slide-up">What Our Clients Say</h2>
+            <div class="testimonial-list">
+                <div class="testimonial-item animate-slide-up delay-1">
+                    <p>"Working with this agency was a game-changer for our business. Their expertise in web development and digital marketing helped us achieve our goals faster than we thought possible."</p>
+                    <h4>Happy Client One</h4>
+                    <p>Tech Solutions Co.</p>
+                </div>
+                 <div class="testimonial-item animate-slide-up delay-2">
+                    <p>"The design team created a user interface that our customers love. It's intuitive, visually appealing, and has significantly improved user engagement."</p>
+                    <h4>Satisfied Client Two</h4>
+                    <p>Creative Ventures Ltd.</p>
+                </div>
+                 <div class="testimonial-item animate-slide-up delay-3">
+                    <p>"Their digital marketing strategies have had a real impact on our online presence. We've seen a significant increase in traffic and conversions since partnering with them."</p>
+                    <h4>Pleased Client Three</h4>
+                    <p>Growth Partners Inc.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2 class="animate-slide-up">Get in Touch</h2>
+            <form id="contact-form" class="animate-slide-up delay-1">
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" required></textarea>
+                </div>
+                <button type="submit" class="cta-button">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Your Agency. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script type="module" src="main.js"></script>
 </body>
 </html>
